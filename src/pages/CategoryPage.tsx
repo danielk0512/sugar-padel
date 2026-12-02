@@ -7,7 +7,7 @@ const validCategories = ['padelbat', 'padelsko', 'tilbehoer'];
 
 export default function CategoryPage() {
   const { category } = useParams<{ category: string }>();
-  const [searchParams, setSearchParams] = useSearchParams();
+  const [, setSearchParams] = useSearchParams();
 
   useEffect(() => {
     if (category && validCategories.includes(category)) {
