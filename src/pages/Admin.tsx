@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { LayoutDashboard, Package, Calendar, ShoppingBag, Users, BarChart3, LogOut } from 'lucide-react';
+import { LayoutDashboard, Package, Calendar, ShoppingBag, BarChart3, LogOut } from 'lucide-react';
 import { products } from '../data/products';
 
 export default function Admin() {
